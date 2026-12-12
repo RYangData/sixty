@@ -1,0 +1,12 @@
+{
+  "name": "sixty",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.0.0"
+  }
+}
